@@ -232,7 +232,7 @@ GET /api/products?category=Books&sort=price_asc
 ## 👤 Author
 
 **Vishal**
-- GitHub: [@YOUR-USERNAME](https://github.com/YOUR-USERNAME)
+- GitHub: [Vagisha-Rani](https://github.com/Vagisha-Rani)
 - LinkedIn: _add your LinkedIn link_
 
 ---
