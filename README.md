@@ -111,7 +111,7 @@ ecommerce-product-page/
 
 ### 1. Clone the repository
 ```bash
-git clone https://github.com/YOUR-USERNAME/ecommerce-product-page.git
+git clone https://github.com/Vagisha-Rani/ecommerce-product-page
 cd ecommerce-product-page
 ```
 
