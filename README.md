@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 🛍️ ShopEasy - E-commerce Product Page
 
 A responsive e-commerce website where users can browse products, filter and search them, add items to a cart, change quantities, see a live total price, and keep their cart after reloading the page.
@@ -240,3 +241,7 @@ GET /api/products?category=Books&sort=price_asc
 ## 📄 License
 
 This project was built for learning and portfolio purposes.
+=======
+# ecommerce-product-page
+Responsive e-commerce website with product filters, search, sorting, a shopping cart that persists in localStorage, and checkout validation. Built with HTML, CSS, Bootstrap, JavaScript, Node.js, Express and MySQL.
+>>>>>>> 2b3a7fb895827731dbd745cec8832683a0e9546f
